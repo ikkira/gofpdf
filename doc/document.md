@@ -64,13 +64,13 @@ Best wishes to all of you.
 To install the package on your system, run
 
 ```shell
-go get github.com/jung-kurt/gofpdf
+go get github.com/ikkira/gofpdf
 ```
 
 Later, to receive updates, run
 
 ```shell
-go get -u -v github.com/jung-kurt/gofpdf/...
+go get -u -v github.com/ikkira/gofpdf/...
 ```
 
 ## Quick Start
@@ -268,7 +268,7 @@ for file attachments and annotations.
 [fpdf-test]: https://github.com/jung-kurt/gofpdf/blob/master/fpdf_test.go
 [gfont]: https://fonts.google.com/
 [github]: https://github.com/jung-kurt/gofpdf
-[godoc]: https://pkg.go.dev/github.com/jung-kurt/gofpdf
+[godoc]: https://pkg.go.dev/github.com/ikkira/gofpdf
 [gofpdf-fork]: https://techgaun.github.io/active-forks/index.html#jung-kurt/gofpdf
 [issue109]: https://github.com/jung-kurt/gofpdf/issues/109
 [jung]: https://github.com/jung-kurt/

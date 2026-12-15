@@ -42,16 +42,18 @@ type protectType struct {
 	padding       []byte
 	encryptionKey []byte
 	objNum        int
-	rc4cipher     *rc4.Cipher
-	rc4n          uint32 // Object number associated with rc4 cipher
 }
 
 func (p *protectType) rc4(n uint32, buf *[]byte) {
-	if p.rc4cipher == nil || p.rc4n != n {
-		p.rc4cipher, _ = rc4.NewCipher(p.objectKey(n))
-		p.rc4n = n
+	// ISO 32000-1 §7.6.2 Algorithm 1: each string/stream in an object
+	// must start a fresh RC4 cipher from the object key. Caching the
+	// cipher across Info strings garbles Title/Subject/Keywords after
+	// Producer (jung-kurt/gofpdf#177).
+	c, err := rc4.NewCipher(p.objectKey(n))
+	if err != nil {
+		return
 	}
-	p.rc4cipher.XORKeyStream(*buf, *buf)
+	c.XORKeyStream(*buf, *buf)
 }
 
 func (p *protectType) objectKey(n uint32) []byte {

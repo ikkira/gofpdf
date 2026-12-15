@@ -4,12 +4,14 @@
 Intended](http://unmaintained.tech/badge.svg)](http://unmaintained.tech/)
 [![MIT
 licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/jung-kurt/gofpdf/master/LICENSE)
-[![GoDoc](https://img.shields.io/badge/godoc-GoFPDF-blue.svg)](https://pkg.go.dev/github.com/jung-kurt/gofpdf)
+[![GoDoc](https://img.shields.io/badge/godoc-GoFPDF-blue.svg)](https://pkg.go.dev/github.com/ikkira/gofpdf)
 
 ![](https://raw.githubusercontent.com/jung-kurt/gofpdf/master/image/logo_gofpdf.jpg)
 
 Package gofpdf implements a PDF document generator with high level
 support for text, drawing and images.
+
+This repository is a public continuation of [jung-kurt/gofpdf](https://github.com/jung-kurt/gofpdf). Module path is `github.com/ikkira/gofpdf`. PDF encryption starts a fresh RC4 cipher for every string and stream, so encrypted document Info fields (Title, Subject, Keywords, dates) decrypt correctly.
 
 ## Features
 
@@ -71,13 +73,13 @@ appreciated. Best wishes to all of you.
 To install the package on your system, run
 
 ``` shell
-go get github.com/jung-kurt/gofpdf
+go get github.com/ikkira/gofpdf
 ```
 
 Later, to receive updates, run
 
 ``` shell
-go get -u -v github.com/jung-kurt/gofpdf/...
+go get -u -v github.com/ikkira/gofpdf/...
 ```
 
 ## Quick Start

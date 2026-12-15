@@ -5,9 +5,9 @@ import (
 
 	"github.com/boombuler/barcode/code128"
 	"github.com/boombuler/barcode/qr"
-	"github.com/jung-kurt/gofpdf"
-	"github.com/jung-kurt/gofpdf/contrib/barcode"
-	"github.com/jung-kurt/gofpdf/internal/example"
+	"github.com/ikkira/gofpdf"
+	"github.com/ikkira/gofpdf/contrib/barcode"
+	"github.com/ikkira/gofpdf/internal/example"
 )
 
 func createPdf() (pdf *gofpdf.Fpdf) {

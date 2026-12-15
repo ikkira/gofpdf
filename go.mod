@@ -1,4 +1,4 @@
-module github.com/jung-kurt/gofpdf
+module github.com/ikkira/gofpdf
 
 go 1.12
 
